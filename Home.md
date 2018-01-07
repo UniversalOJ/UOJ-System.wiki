@@ -6,7 +6,7 @@ Docs and introduction are [here](https://UniversalOJ.github.io).
 This is the Contributing Rules, which incude:  
 这是参与贡献的规则 Wiki，包括：
 
-- [Commit message format | Commit 信息格式]()
+- [Commit message format | Commit 信息格式](https://github.com/UniversalOJ/UOJ-System/wiki/Commit-message-format)
 - [Change log format | 更新日志格式]()
 - [Branch name format | Branch 命名格式]()
 - [Pull request rule | Pull request 规则]()
