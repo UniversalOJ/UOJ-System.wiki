@@ -7,7 +7,9 @@ This is the Contributing Rules, which incude:
 这是参与贡献的规则 Wiki，包括：
 
 - [Commit message format | Commit 信息格式](https://github.com/UniversalOJ/UOJ-System/wiki/Commit-message-format)
-- [Change log format | 更新日志格式]()
-- [Branch name format | Branch 命名格式]()
+- [Change log format | 更新日志格式](https://github.com/UniversalOJ/UOJ-System/wiki/Change-log-format)
+- [Branch rule | Branch 规则]()
 - [Pull request rule | Pull request 规则]()
 - [Todo list]()
+
+Reference | 参考: [neko-dev](https://neko-dev.github.io/GUIDELINE/#/contribution/)
