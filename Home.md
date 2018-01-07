@@ -8,6 +8,6 @@ This is the Contributing Rules, which incude:
 
 - [Commit message format | Commit 信息格式]()
 - [Change log format | 更新日志格式]()
-- [Branch Name Format | Branch 命名格式]()
-- [Pull Request Rule | Pull Request 规则]()
-- [Todo List]()
+- [Branch name format | Branch 命名格式]()
+- [Pull request rule | Pull request 规则]()
+- [Todo list]()
