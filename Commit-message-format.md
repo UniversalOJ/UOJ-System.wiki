@@ -1,3 +1,5 @@
+# Commit message format | Commit 信息格式
+
 每个 Commit 的 Commit Message 都包括三个部分：`title`、`body` 和 `footer`。  
 Commit Message of every commit should include three parts: `title`, `body` and `footer`
 
