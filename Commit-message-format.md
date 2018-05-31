@@ -78,6 +78,7 @@ scope: {
   myAttr: '@',
 }
 The removed `inject` wasn't generaly useful for directives so there should be no code using it.
+```
 
 ### （2）关闭 Issue
 
